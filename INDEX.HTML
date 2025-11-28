@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaña de Donación de Ropa - Plantel Tepic 310</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #001F54, #005792, #00A6FB);
+            background-size: 300% 300%;
+            animation: fondoMov 10s infinite alternate ease-in-out;
+            color: white;
+            text-align: center;
+        }
+
+        @keyframes fondoMov {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 100% 50%; }
+        }
+
+        header {
+            padding: 40px 20px;
+            background: rgba(0,0,0,0.30);
+            backdrop-filter: blur(4px);
+            animation: aparecer 1.5s ease;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 0px 0px 10px black;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 0;
+        }
+
+        .contenedor {
+            padding: 30px;
+        }
+
+        .tarjeta {
+            background: rgba(255,255,255,0.12);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px auto;
+            width: 92%;
+            max-width: 650px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.35);
+            animation: flotar 3s infinite ease-in-out alternate;
+        }
+
+        @keyframes flotar {
+            from { transform: translateY(0px); }
+            to { transform: translateY(-10px); }
+        }
+
+        img {
+            width: 85%;
+            max-width: 370px;
+            margin-top: 15px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+        }
+
+        .boton {
+            display: inline-block;
+            background: #00A6FB;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 35px;
+            margin-top: 25px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .boton:hover {
+            background: white;
+            color: #005792;
+            box-shadow: 0 0 20px #00A6FB;
+            transform: scale(1.08);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(0,0,0,0.30);
+            font-size: 0.9rem;
+        }
+
+        .lista {
+            text-align: left;
+            margin: 0 auto;
+            max-width: 400px;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Campaña de Donación de Ropa</h1>
+    <h2>Plantel CONALEP Tepic 310 • Apoyo a Comunidades de la Sierra</h2>
+</header>
+
+<div class="contenedor">
+
+    <div class="tarjeta">
+        <h2>💛 ¿Por qué hacemos esta campaña?</h2>
+        <p>
+            Muchas familias de la sierra enfrentan frío extremo, falta de recursos 
+            y dificultades para conseguir ropa adecuada.  
+            Queremos llevarles abrigo, esperanza y solidaridad.
+        </p>
+
+
+        <h2>✔ ¿Qué puedes donar?</h2>
+
+        <div class="lista">
+            <ul>
+                <li>Ropa en buen estado para niños, jóvenes y adultos</li>
+                <li>Chamarras, suéteres y sudaderas</li>
+                <li>Pantalones y playeras</li>
+                <li>Zapatos y tenis limpios</li>
+                <li>Cobijas y bufandas</li>
+                <li>Guantes, gorros y ropa térmica</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <h2>📍 Punto de Entrega</h2>
+        <p>
+            Instalaciones del Plantel Tepic 310<br>  
+            Alejandrina esquina con Topacio, 63173 Municipio de Tepic, Nayarit
+        </p>
+
+        <h2>🕒 Horario</h2>
+        <p>
+            Lunes a Viernes  
+            8:00 AM a 1:00 PM
+        </p>
+
+        <h2>📅 Fecha Límite</h2>
+        <p>Hasta el 3 de diciembre</p>
+
+        <h2>📢 ¿Quién organiza?</h2>
+        <p>Alumnos y personal del Plantel Tepic 310 comprometidos con la comunidad</p>
+
+    </div>
+
+</div>
+
+<footer>
+    Campaña oficial del Plantel CONALEP Tepic 310 • Unidos por la Sierra © 2025
+</footer>
+
+</body>
+</html>
